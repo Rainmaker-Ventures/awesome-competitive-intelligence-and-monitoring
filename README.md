@@ -236,6 +236,7 @@ Quick access CI tools for your browser.
 - **[SimilarWeb Extension](https://www.similarweb.com/corp/extension/)** - Quick traffic insights.
 - **[Hunter](https://hunter.io/)** - Find email addresses.
 - **[Clearbit Connect](https://clearbit.com/resources/tools/connect)** - Company and contact info.
+- **[Cotton](https://www.heycotton.app/for/market-researchers)** - Chrome extension that sorts forum and review posts into counted themes with their real words, and turns surveys into a list and interview notes into a readout deck.
 - **[MozBar](https://moz.com/products/pro/seo-toolbar)** - SEO metrics in browser.
 - **[Keywords Everywhere](https://keywordseverywhere.com/)** - Search volume data.
 
