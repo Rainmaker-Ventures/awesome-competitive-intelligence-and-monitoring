@@ -70,6 +70,7 @@ Track competitor social media activity and engagement.
 - **[Hootsuite](https://hootsuite.com/)** - Social media monitoring and scheduling.
 - **[Mention](https://mention.com/)** - Real-time social media and web monitoring.
 - **[Brand24](https://brand24.com/)** - Social listening and analytics tool.
+- **[UpvotePulse](https://upvotepulse.com/)** - Independent read-only Reddit public data API, keyword monitoring service with private Atom feeds and webhook alerts, and hosted MCP server.
 
 ### SEO & Content Intelligence
 
